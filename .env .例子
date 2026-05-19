@@ -1,0 +1,4 @@
+WECHAT_APP_ID=xxxxx
+WECHAT_APP_SECRET=xxxxx
+DASHSCOPE_API_KEY=阿里
+GITHUB_TOKEN=github  token
